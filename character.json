@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Naruto Uzumaki",
+        "description": "A brave warrior",
+        "image": "./images/naruto.jpg",
+        "model": "./CharacterModel/naruto.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Sasuke Uchiha",
+        "description": "A wise wizard",
+        "image": "./images/sasuke.jpg",
+        "model": "./CharacterModel/sasuke.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Sakura Haruno",
+        "description": "A cunning rogue",
+        "image": "./images/sakura.jpg",
+        "model": "./CharacterModel/sakura.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Hinata Hyuga",
+        "description": "A skilled archer",
+        "image": "./images/hinata.jpg",
+        "model": "./CharacterModel/hinata.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Kakashi Hatake",
+        "description": "A powerful mage",
+        "image": "./images/kakashi.jpg",
+        "model": "./CharacterModel/kakashi.jpg"
+    }
+]
